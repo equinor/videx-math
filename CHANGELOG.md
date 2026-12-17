@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.2.7](https://github.com/equinor/videx-math/compare/v1.2.6...v1.2.7) (2026-12-17)
+
+
+### Bug Fixes
+
+* **npm:** bump terser from 5.31.6 to 5.51.4 ([#219](https://github.com/equinor/videx-math/issues/219)) ([3eee501](https://github.com/equinor/videx-math/commit/3eee501b0c3c700d23a6c7a1223a08b79440723b))
+* **npm:** bump vite from 8.3.5 to 8.4.4 ([#223](https://github.com/equinor/videx-math/issues/223)) ([2a0dfce](https://github.com/equinor/videx-math/commit/2a0dfce7c18483923d22d057e6d3471be8d78b1a))
+
 ## [1.2.6](https://github.com/equinor/videx-math/compare/v1.2.5...v1.2.6) (2026-10-27)
 
 
